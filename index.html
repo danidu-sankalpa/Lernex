@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lernex – Study smarter</title>
+<meta name="description" content="Lernex is a free learning app with past papers, notes, tutes, top teacher lessons, exam countdowns and performance analysis. No ads. Works offline.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Lernex – Study smarter">
+<meta property="og:description" content="Past papers, notes, tutes, teacher lessons, exam countdowns and more. 100% free, no ads, works offline.">
+<meta property="og:image" content="assets/logo.jpg">
+<link rel="icon" type="image/png" href="assets/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-papers" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
+    <symbol id="i-notes" viewBox="0 0 24 24"><path d="M5 4h12a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2z"/><path d="M9 4v16M12 9h4"/></symbol>
+    <symbol id="i-tutes" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></symbol>
+    <symbol id="i-teacher" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></symbol>
+    <symbol id="i-guide" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></symbol>
+    <symbol id="i-timer" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="16" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16"/><path d="m8 15 3.5-4 3 2.5L19 7"/></symbol>
+    <symbol id="i-news" viewBox="0 0 24 24"><path d="M5 4h12v16H7a2 2 0 0 1-2-2z"/><path d="M17 8h3v10a2 2 0 0 1-2 2M8.5 8h5M8.5 12h5M8.5 16h3"/></symbol>
+    <symbol id="i-offline" viewBox="0 0 24 24"><path d="M3 3l18 18"/><path d="M8.5 16.4a5 5 0 0 1 7 0M5 12.9a10 10 0 0 1 3-2M12 20h.01M19 12.9a10 10 0 0 0-5.5-2.8"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5m0 0 6-6m-6 6 6 6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M5 12h14m0 0-6-6m6 6-6 6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></symbol>
+    <symbol id="i-android" viewBox="0 0 24 24"><path d="M6 17v-5a6 6 0 0 1 12 0v5a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z"/><path d="M8.5 5 7 3M15.5 5 17 3M9.5 11.5h.01M14.5 11.5h.01"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></symbol>
+    <symbol id="i-desktop" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  </defs>
+</svg>
+
+<!-- Frosted glass navbar -->
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Lernex home">
+    <img src="assets/logo.jpg" alt="Lernex logo" width="30" height="30">
+    <span>Lernex</span>
+  </a>
+  <nav class="nav-links" id="navLinks" aria-label="Main">
+    <a href="#screens">Screens</a>
+    <a href="#features">Features</a>
+    <a href="#free">Why Lernex</a>
+    <a href="#about">About</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <a class="btn btn-sm btn-red" href="#get">Download</a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+    <svg class="ic"><use href="#i-menu"/></svg>
+  </button>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero wrap">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <img class="hero-logo reveal" src="assets/logo.jpg" alt="Lernex logo" width="84" height="84">
+    <p class="eyebrow reveal">Learning app</p>
+    <h1 class="reveal">Study smarter.<br><span class="red">All in one app.</span></h1>
+    <p class="lead reveal">Past papers, notes, tutes, top teacher lessons, exam countdowns and performance analysis. Completely free, no ads, and it works offline.</p>
+    <div class="cta reveal">
+      <a class="btn btn-red js-download" href="#get"><svg class="ic"><use href="#i-download"/></svg>Download for Android</a>
+      <span class="chip chip-soft">Coming soon</span>
+    </div>
+    <p class="fine reveal">iOS is on the way. Sign up with Google, no extra account needed.</p>
+
+    <div class="stats reveal">
+      <div class="stat"><b>100%</b><span>Free</span></div>
+      <div class="stat"><b>0</b><span>Ads</span></div>
+      <div class="stat"><b>12+</b><span>Features</span></div>
+      <div class="stat"><b>Offline</b><span>Ready</span></div>
+    </div>
+  </section>
+
+  <!-- SCREENS CAROUSEL -->
+  <section class="wrap" id="screens">
+    <div class="stage-card reveal">
+      <div class="stage" id="stage" aria-roledescription="carousel" aria-label="Lernex app screenshots"></div>
+      <div class="stage-ctrl">
+        <button class="round" id="prev" aria-label="Previous screenshot"><svg class="ic"><use href="#i-left"/></svg></button>
+        <div class="dots" id="dots" role="tablist" aria-label="Choose screenshot"></div>
+        <button class="round" id="next" aria-label="Next screenshot"><svg class="ic"><use href="#i-right"/></svg></button>
+      </div>
+      <p class="hint">Drag or swipe to explore</p>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="wrap section" id="features">
+    <h2 class="reveal">Everything for your exams,<br>in one app.</h2>
+    <p class="sub reveal">Stop jumping between apps, groups and websites. Lernex keeps your whole study life in one place.</p>
+
+    <div class="grid" id="featureGrid">
+      <article class="card reveal"><svg class="ic ic-red"><use href="#i-papers"/></svg><h3>Past papers</h3><p>Practise with real past papers and get used to the exam style.</p></article>
+      <article class="card reveal"><svg class="ic ic-red"><use href="#i-notes"/></svg><h3>Notes</h3><p>Clean, organised notes for every subject, ready when you are.</p></article>
+      <article class="card reveal"><svg class="ic ic-red"><use href="#i-tutes"/></svg><h3>Tutes</h3><p>Tutorial sheets and extra practice, all in one library.</p></article>
+      <article class="card reveal"><svg class="ic ic-red"><use href="#i-teacher"/></svg><h3>Best teacher lessons</h3><p>Learn from top teachers, wherever and whenever you want.</p></article>
+      <article class="card reveal"><svg class="ic ic-red"><use href="#i-user"/></svg><h3>Social profile</h3><p>Build your profile, show your interests and link your socials.</p></article>
+      <article class="card reveal"><svg class="ic ic-red"><use href="#i-chat"/></svg><h3>Friend chat</h3><p>Talk with friends, share ideas and study together.</p></article>
+      <article class="card reveal"><svg class="ic ic-red"><use href="#i-guide"/></svg><h3>Exam guide</h3><p>Know what to study and how to prepare, step by step.</p></article>
+      <article class="card reveal"><svg class="ic ic-red"><use href="#i-timer"/></svg><h3>Exam countdown</h3><p>See exactly how much time is left, down to the second.</p></article>
+      <article class="card reveal"><svg class="ic ic-red"><use href="#i-cal"/></svg><h3>Schedule</h3><p>Plan your study time and keep every day on track.</p></article>
+      <article class="card reveal"><svg class="ic ic-red"><use href="#i-chart"/></svg><h3>Performance analysis</h3><p>Charts that show how you are improving and where to focus.</p></article>
+      <article class="card reveal"><svg class="ic ic-red"><use href="#i-news"/></svg><h3>Education news</h3><p>Exam dates, syllabus changes and school news as they happen.</p></article>
+      <article class="card reveal"><svg class="ic ic-red"><use href="#i-offline"/></svg><h3>Works offline</h3><p>Study without data. Your content is there even without internet.</p></article>
+    </div>
+  </section>
+
+  <!-- SHOWCASE -->
+  <section class="wrap section">
+    <div class="bento">
+      <div class="panel reveal">
+        <p class="eyebrow">Exam countdown</p>
+        <h3 class="panel-title">Never lose track of time.</h3>
+        <p class="muted">A live countdown to your exam, right on your home screen. This one is running for real.</p>
+        <div class="cd" aria-live="off">
+          <small>G.C.E. A/L 2027</small>
+          <div class="cd-row">
+            <div><b id="cdD">--</b><span>Days</span></div>
+            <div><b id="cdH">--</b><span>Hours</span></div>
+            <div><b id="cdM">--</b><span>Minutes</span></div>
+            <div><b id="cdS">--</b><span>Seconds</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel reveal">
+        <p class="eyebrow">Performance analysis</p>
+        <h3 class="panel-title">See yourself improve.</h3>
+        <p class="muted">Track your marks over time and find the subjects that need more love.</p>
+        <svg class="chart" viewBox="0 0 320 140" role="img" aria-label="Sample line chart showing marks improving over time">
+          <defs>
+            <linearGradient id="g1" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0" stop-color="#e8183e" stop-opacity=".45"/>
+              <stop offset="1" stop-color="#e8183e" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <g stroke="rgba(255,255,255,.08)" stroke-width="1">
+            <path d="M0 20H320M0 60H320M0 100H320M0 138H320"/>
+          </g>
+          <path class="area" d="M0 112 C30 104 45 96 70 90 S110 98 135 72 S185 66 210 48 S270 34 320 16 V140 H0Z" fill="url(#g1)"/>
+          <path class="line" d="M0 112 C30 104 45 96 70 90 S110 98 135 72 S185 66 210 48 S270 34 320 16" fill="none" stroke="#e8183e" stroke-width="3" stroke-linecap="round" pathLength="1"/>
+        </svg>
+        <p class="tiny">Sample chart for illustration.</p>
+      </div>
+
+      <div class="panel reveal">
+        <p class="eyebrow">Friends</p>
+        <h3 class="panel-title">Study is better together.</h3>
+        <p class="muted">Chat with friends, share what you learn and keep each other motivated.</p>
+        <div class="bubbles" aria-hidden="true">
+          <span class="b in">Did you finish the paper?</span>
+          <span class="b out">Just did. Want to compare answers?</span>
+          <span class="b in">Yes please</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY LERNEX -->
+  <section class="wrap section" id="free">
+    <h2 class="reveal">Free. Simple. Yours.</h2>
+    <p class="sub reveal">No catch. Just a clean app that helps you learn.</p>
+    <div class="trio">
+      <div class="trio-item reveal"><svg class="ic ic-red"><use href="#i-check"/></svg><h3>100% free</h3><p>Every feature is free. No paywalls, no hidden plans.</p></div>
+      <div class="trio-item reveal"><svg class="ic ic-red"><use href="#i-check"/></svg><h3>No ads</h3><p>Nothing pops up between you and your studies.</p></div>
+      <div class="trio-item reveal"><svg class="ic ic-red"><use href="#i-check"/></svg><h3>Offline ready</h3><p>Open your content any time, even with no connection.</p></div>
+      <div class="trio-item reveal"><svg class="ic ic-red"><use href="#i-check"/></svg><h3>Google sign up</h3><p>Get started in a few taps with your Google account.</p></div>
+    </div>
+  </section>
+
+  <!-- ABOUT / MADE BY -->
+  <section class="wrap section about" id="about">
+    <div class="about-photo reveal">
+      <img src="assets/founder.jpg" alt="Danidu Sankalpa, creator of Lernex" width="1659" height="2212">
+    </div>
+    <div class="about-copy reveal">
+      <p class="eyebrow">About</p>
+      <h2>Made by one person.</h2>
+      <p class="lead-sm">Lernex is designed and built by <b>Danidu Sankalpa</b>.</p>
+      <p class="muted">It is built by one person for students who simply want everything they need to study in one place, without ads and without a price tag.</p>
+      <p class="made">Made in Sri Lanka 🇱🇰</p>
+      <div class="links">
+        <a class="pill" href="https://github.com/danidu-sankalpa" target="_blank" rel="noopener">GitHub</a>
+        <a class="pill" href="#" data-placeholder>Instagram</a>
+        <a class="pill" href="#" data-placeholder>WhatsApp</a>
+        <a class="pill" href="#" data-placeholder>TikTok</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GET LERNEX -->
+  <section class="wrap section" id="get">
+    <h2 class="reveal">Get Lernex.</h2>
+    <p class="sub reveal">Free on your phone. More platforms are on the way.</p>
+
+    <div class="plat">
+      <article class="plat-card plat-main reveal">
+        <div class="plat-head"><svg class="ic ic-red"><use href="#i-android"/></svg><h3>Android</h3><span class="chip">Coming soon</span></div>
+        <p class="muted">The full Lernex app, free, with no ads. Works offline once your content is downloaded.</p>
+        <div class="row">
+          <a class="btn btn-red js-download" href="#get"><svg class="ic"><use href="#i-download"/></svg>Download for Android</a>
+        </div>
+      </article>
+      <article class="plat-card reveal">
+        <div class="plat-head"><svg class="ic"><use href="#i-phone"/></svg><h3>iOS</h3><span class="chip chip-soft">Later</span></div>
+        <p class="muted">An iPhone version is planned for the future.</p>
+      </article>
+      <article class="plat-card reveal">
+        <div class="plat-head"><svg class="ic"><use href="#i-desktop"/></svg><h3>Windows, macOS &amp; Linux</h3><span class="chip chip-soft">Not available</span></div>
+        <p class="muted">Lernex is mobile only for now.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="wrap section faq" id="faq">
+    <h2 class="reveal">Questions</h2>
+    <div class="acc reveal">
+      <details><summary>Is Lernex free?<svg class="ic"><use href="#i-plus"/></svg></summary><p>Yes. Lernex is 100% free, and every feature is open to everyone.</p></details>
+      <details><summary>Are there ads?<svg class="ic"><use href="#i-plus"/></svg></summary><p>No. There are no ads anywhere in the app.</p></details>
+      <details><summary>Do I need an account?<svg class="ic"><use href="#i-plus"/></svg></summary><p>You can sign up quickly with your Google account, so there is no long form to fill in.</p></details>
+      <details><summary>Does it work offline?<svg class="ic"><use href="#i-plus"/></svg></summary><p>Yes. Lernex is built to work offline, so you can keep studying even without internet.</p></details>
+      <details><summary>What can I find inside the app?<svg class="ic"><use href="#i-plus"/></svg></summary><p>Past papers, notes, tutes, lessons from top teachers, an exam guide, exam countdown, a study schedule, performance analysis charts, education news, a social profile and friend chat.</p></details>
+      <details><summary>Which platforms are supported?<svg class="ic"><use href="#i-plus"/></svg></summary><p>Android is coming soon. iOS is planned for later. There are no desktop versions right now.</p></details>
+      <details><summary>Is there an iPhone app?<svg class="ic"><use href="#i-plus"/></svg></summary><p>Not yet, but it is planned. Follow the creator on GitHub to hear first.</p></details>
+      <details><summary>How can I contact the creator?<svg class="ic"><use href="#i-plus"/></svg></summary><p>Use the links in the About section above to reach Danidu directly.</p></details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="#top"><img src="assets/logo.jpg" alt="" width="26" height="26"><span>Lernex</span></a>
+    <p>Made by <b>Danidu Sankalpa</b> · © <span id="yr">2026</span> Lernex</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
